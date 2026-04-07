@@ -21,6 +21,15 @@ Framework minimo y reutilizable para el flujo **orquestador + subagentes** en cu
 3) Mantén `.codex/ORCHESTRATION.md` sin cambios salvo que necesites ajustar el flujo global.
 4) (Opcional) Sincroniza las skills a tu carpeta global de OpenCode: `~/.codex/skills`.
 
+## Bootstrap rapido
+
+```sh
+# desde el repo destino
+cp -R /ruta/al/opencode-orchestration-template/.codex .
+cp /ruta/al/opencode-orchestration-template/AGENTS.md .
+# luego edita AGENTS.md con tu stack
+```
+
 ## Que editar por proyecto
 
 - Solo `AGENTS.md`.
