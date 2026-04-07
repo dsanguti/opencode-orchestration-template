@@ -1,7 +1,7 @@
 interface:
   display_name: "Core UX Conversion"
-  short_description: "UX/UI skill for hierarchy, clarity, and CTA effectiveness"
-  default_prompt: "Use $core-ux-conversion to read `AGENTS.md` and `.codex/ORCHESTRATION.md`, evaluate hierarchy and conversion clarity, and propose actionable UX improvements."
+  short_description: "Skill UX/UI para jerarquia, claridad y efectividad de CTAs"
+  default_prompt: "Usa $core-ux-conversion para leer `AGENTS.md` y `.codex/ORCHESTRATION.md`, evaluar jerarquia y claridad de conversion, y proponer mejoras UX accionables."
 
 policy:
   allow_implicit_invocation: true
