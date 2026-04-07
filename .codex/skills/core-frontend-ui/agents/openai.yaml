@@ -1,0 +1,7 @@
+interface:
+  display_name: "Core Frontend UI"
+  short_description: "Frontend UI skill for modular, high-performance layouts and components"
+  default_prompt: "Use $core-frontend-ui to read `AGENTS.md` and `.codex/ORCHESTRATION.md`, inspect the real UI context, and implement the frontend change step by step."
+
+policy:
+  allow_implicit_invocation: true

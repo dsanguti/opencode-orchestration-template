@@ -1,0 +1,7 @@
+interface:
+  display_name: "Core Tests Debug"
+  short_description: "Debugging and QA skill for regressions and critical flows"
+  default_prompt: "Use $core-tests-debug to read `AGENTS.md` and `.codex/ORCHESTRATION.md`, gather evidence first, diagnose root cause, and validate the fix step by step."
+
+policy:
+  allow_implicit_invocation: true
